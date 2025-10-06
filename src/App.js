@@ -1,7 +1,9 @@
 import logo from './logo.svg';
 import './App.css';
+import React from 'react';
 
 export function App() {
+    const yearElement = React.createElement('p', null, 'Текущий год : ' + new Date().getFullYear());
     return (
         <div className="App">
             <header className="App-header">
@@ -17,9 +19,9 @@ export function App() {
                 >
                     Learn React
                 </a>
-                <p>Текущий год : {new Date().getFullYear()}</p>
+                {/* <p>Текущий год : {new Date().getFullYear()}</p>  */}
+                {yearElement}
             </header>
         </div>
     );
 }
-//Данный код выполнен без jsx ,нужно сделать с JSX и подписать где императивнй метод где декларативный.
